@@ -1,6 +1,6 @@
 # Faraj Abbasi
 
-Second-year software engineering student at the University of Queensland. I like to build cool stuff, and help fund it at [NextGen Ventures](https://x.com/nextgenvc_au).
+Second-year software engineering student at the University of Queensland. I like to build cool stuff.
 
 ## Projects
 
